@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Kelwa — AI/ML Engineer</title>
+  <meta name="description" content="Aryan Kelwa — AI/ML Engineer with 1.8+ years building Generative AI, Agentic AI, and LLM-powered systems." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- 3D Background Canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ── Navigation ── -->
+<nav class="nav">
+  <div class="nav-logo">Aryan<span>.</span></div>
+  <button id="hamburger" aria-label="Open menu">☰</button>
+  <ul class="nav-links" id="nav-menu">
+    <li><button class="nav-link" data-section="experience" onclick="scrollToSection('experience')">Experience</button></li>
+    <li><button class="nav-link" data-section="projects"   onclick="scrollToSection('projects')">Projects</button></li>
+    <li><button class="nav-link" data-section="skills"     onclick="scrollToSection('skills')">Skills</button></li>
+    <li><button class="nav-link" data-section="education"  onclick="scrollToSection('education')">Education</button></li>
+    <li><button class="nav-link" data-section="contact"    onclick="scrollToSection('contact')">Contact</button></li>
+  </ul>
+</nav>
+
+<!-- ── Hero ── -->
+<section id="hero" class="section">
+  <h1 class="hero-title">Aryan<br><span class="accent">Kelwa</span></h1>
+  <p class="hero-tagline">
+    AI/ML Engineer with 1.8+ years building production-grade
+    Generative AI, Agentic AI, and LLM-powered systems that move the needle on ROI.
+  </p>
+  <div class="cta-row">
+    <button class="btn btn-primary" onclick="scrollToSection('contact')">Let's work together</button>
+    <button class="btn btn-ghost"   onclick="scrollToSection('projects')">View projects ↓</button>
+  </div>
+  <div class="scroll-down">
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    scroll to explore
+  </div>
+</section>
+
+<!-- ── Experience ── -->
+<section id="experience" class="section">
+  <div class="section-label">Career</div>
+  <h2 class="section-title">Experience</h2>
+  <div class="divider-line"></div>
+
+  <div class="stats-row reveal">
+    <div class="stat-card"><div class="stat-num">1.8+</div><div class="stat-label">Years Experience</div></div>
+    <div class="stat-card"><div class="stat-num">65%</div><div class="stat-label">Reporting Time Cut</div></div>
+    <div class="stat-card"><div class="stat-num">95%</div><div class="stat-label">Production Time Saved</div></div>
+  </div>
+
+  <div class="card reveal">
+    <div class="card-head">
+      <div>
+        <div class="card-title">AI / ML Engineer</div>
+        <div class="card-company">Xalt Analytics Pvt Ltd · Indore, India</div>
+      </div>
+      <div class="card-date">Oct 2024 – Present</div>
+    </div>
+    <div class="bullet">Architected a GenAI-powered reporting &amp; recommendation system for multi-channel ad campaigns — cutting reporting turnaround by 65% and boosting campaign ROI by 22%.</div>
+    <div class="bullet">Engineered a GenAI UGC ad pipeline reducing production time by 95% and cost by 85%, generating near real-time video ads from a single product image using multi-agent vision, language, and video models.</div>
+    <div class="bullet">Developed a CrewAI custom flow automating campaign activation via router-based preflight checks, natural language-to-SQL conversion, and an analysis Crew.</div>
+    <div class="bullet">Led a virtual photoshoot system with Stable Diffusion + BiRefNet, accelerating creative delivery 3× and reducing production costs by 75%.</div>
+  </div>
+</section>
+
+<!-- ── Projects ── -->
+<section id="projects" class="section">
+  <div class="section-label">Work</div>
+  <h2 class="section-title">Projects</h2>
+  <div class="divider-line"></div>
+
+  <div class="card reveal">
+    <div class="card-head">
+      <div class="card-title">AI-Driven Marketing Automation System</div>
+    </div>
+    <div class="tag-row">
+      <span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">ML</span>
+      <span class="tag">Flask</span><span class="tag">Unsupervised Learning</span>
+    </div>
+    <div class="bullet">End-to-end GenAI ad copy pipeline with LLMs &amp; prompt engineering — reduced manual copywriting effort by 80%.</div>
+    <div class="bullet">RFM-based customer segmentation using advanced clustering algorithms — 25% improvement in targeting accuracy.</div>
+    <div class="bullet">Production-grade sentiment service via HuggingFace transformers — 80% classification accuracy on campaign feedback.</div>
+    <div class="bullet">RAG-powered chatbot with semantic search &amp; vector retrieval, reducing support tickets significantly.</div>
+    <div class="bullet">Real-time budget allocation &amp; ad scheduling — improved ROI by 25–35% and cut wasted ad spend by 20%.</div>
+  </div>
+
+  <div class="card reveal">
+    <div class="card-head">
+      <div class="card-title">Prediction &amp; Risk Management System</div>
+    </div>
+    <div class="tag-row">
+      <span class="tag">ML</span><span class="tag">CatBoost</span>
+      <span class="tag">Feature Engineering</span><span class="tag">Model Evaluation</span>
+    </div>
+    <div class="bullet">CatBoost-based predictive model for player win probabilities using advanced feature engineering on historical data — 76% model accuracy.</div>
+    <div class="bullet">Automated hedging &amp; risk-management system with adaptive stop-loss and target-profit mechanisms for controlled exposure.</div>
+  </div>
+</section>
+
+<!-- ── Skills ── -->
+<section id="skills" class="section">
+  <div class="section-label">Toolkit</div>
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="divider-line"></div>
+
+  <div class="reveal">
+    <div class="skills-category">
+      <div class="skills-cat-label purple">Core AI / ML Technologies</div>
+      <div class="skills-grid">
+        <span class="skill-pill purple">Machine Learning</span>
+        <span class="skill-pill purple">Generative AI</span>
+        <span class="skill-pill purple">Agentic AI</span>
+        <span class="skill-pill purple">LLMs</span>
+        <span class="skill-pill purple">RAG</span>
+        <span class="skill-pill purple">NLP</span>
+        <span class="skill-pill purple">Diffusion Models</span>
+        <span class="skill-pill purple">Deep Learning</span>
+        <span class="skill-pill purple">Prompt Engineering</span>
+        <span class="skill-pill purple">Reinforcement Learning</span>
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <div class="skills-cat-label teal">Frameworks &amp; Libraries</div>
+      <div class="skills-grid">
+        <span class="skill-pill teal">LangChain</span>
+        <span class="skill-pill teal">LangGraph</span>
+        <span class="skill-pill teal">CrewAI</span>
+        <span class="skill-pill teal">PyTorch</span>
+        <span class="skill-pill teal">TensorFlow</span>
+        <span class="skill-pill teal">FastAPI</span>
+        <span class="skill-pill teal">Transformers</span>
+        <span class="skill-pill teal">Scikit-learn</span>
+        <span class="skill-pill teal">OpenCV</span>
+        <span class="skill-pill teal">AgentOps</span>
+        <span class="skill-pill teal">Pydantic</span>
+        <span class="skill-pill teal">NumPy / Pandas</span>
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <div class="skills-cat-label amber">Platforms, Databases &amp; Tools</div>
+      <div class="skills-grid">
+        <span class="skill-pill amber">AWS</span>
+        <span class="skill-pill amber">PostgreSQL</span>
+        <span class="skill-pill amber">MongoDB</span>
+        <span class="skill-pill amber">ChromaDB</span>
+        <span class="skill-pill amber">HuggingFace</span>
+        <span class="skill-pill amber">Git / GitHub</span>
+        <span class="skill-pill amber">Power BI</span>
+        <span class="skill-pill amber">Vercel</span>
+        <span class="skill-pill amber">Python</span>
+        <span class="skill-pill amber">SQL</span>
+        <span class="skill-pill amber">RESTful API</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Education ── -->
+<section id="education" class="section">
+  <div class="section-label">Background</div>
+  <h2 class="section-title">Education &amp; Awards</h2>
+  <div class="divider-line"></div>
+
+  <div class="card reveal">
+    <div class="card-head">
+      <div>
+        <div class="card-title">B.Tech — Computer Science &amp; Engineering</div>
+        <div class="card-company">Rajiv Gandhi Prodhyogic Vishwavidhyalaya · Madhya Pradesh</div>
+      </div>
+      <div class="card-date">2021 – 2025</div>
+    </div>
+  </div>
+
+  <div class="cert-row reveal">
+    <div class="cert-icon">🏆</div>
+    <div>
+      <div class="cert-title">Cummins Nurturing Brilliance Scholarship</div>
+      <div class="cert-desc">Awarded for academic excellence — covered full tuition fee.</div>
+    </div>
+  </div>
+
+  <div class="cert-row reveal">
+    <div class="cert-icon">📜</div>
+    <div>
+      <div class="cert-title">Generative AI Certification — Udemy</div>
+      <div class="cert-desc">LLM finetuning, Prompt Engineering, Generative AI &amp; Agentic AI applications.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ── -->
+<section id="contact" class="section">
+  <div class="section-label">Reach out</div>
+  <h2 class="section-title">Get in Touch</h2>
+  <div class="divider-line"></div>
+  <p class="section-sub">Open to AI/ML roles, freelance projects, and collaboration.</p>
+
+  <div class="contact-grid reveal">
+    <!-- Info column -->
+    <div class="contact-info">
+      <a class="contact-link" href="mailto:aryan.kelwa.contact@gmail.com">
+        <div class="contact-icon"><span class="contact-icon-inner">✉</span></div>
+        <div>
+          <div style="font-size:0.68rem;color:var(--purple);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px">Email</div>
+          aryan.kelwa.contact@gmail.com
+        </div>
+      </a>
+      <a class="contact-link" href="https://linkedin.com/in/aryan-kelwa-63288624b" target="_blank" rel="noopener">
+        <div class="contact-icon"><span class="contact-icon-inner" style="font-family:serif;font-style:italic">in</span></div>
+        <div>
+          <div style="font-size:0.68rem;color:var(--purple);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px">LinkedIn</div>
+          aryan-kelwa-63288624b
+        </div>
+      </a>
+      <a class="contact-link" href="tel:+917024717167">
+        <div class="contact-icon"><span class="contact-icon-inner">📞</span></div>
+        <div>
+          <div style="font-size:0.68rem;color:var(--purple);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px">Phone</div>
+          +91 70247 17167
+        </div>
+      </a>
+      <div class="contact-link" style="cursor:default;">
+        <div class="contact-icon"><span class="contact-icon-inner">📍</span></div>
+        <div>
+          <div style="font-size:0.68rem;color:var(--purple);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px">Location</div>
+          Indore, Madhya Pradesh, India
+        </div>
+      </div>
+    </div>
+
+    <!-- Form column -->
+    <div class="form-card">
+      <div class="form-title">Send a message</div>
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="f-name">Name <span style="color:var(--pink)">*</span></label>
+            <input id="f-name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="f-email">Email <span style="color:var(--pink)">*</span></label>
+            <input id="f-email" type="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="f-company">Company / Organization</label>
+          <input id="f-company" type="text" placeholder="Where do you work?" />
+        </div>
+        <div class="form-group">
+          <label for="f-subject">Reason for reaching out</label>
+          <select id="f-subject">
+            <option value="job">Job Opportunity</option>
+            <option value="freelance">Freelance / Contract</option>
+            <option value="collab">Collaboration</option>
+            <option value="consulting">AI/ML Consulting</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-message">Message <span style="color:var(--pink)">*</span></label>
+          <textarea id="f-message" placeholder="Tell me what you're working on…" required></textarea>
+        </div>
+        <div id="form-status" class="form-status"></div>
+        <button type="submit" id="submit-btn">Send message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Aryan Kelwa · Indore, India · Built with Three.js, vanilla JS &amp; ☕
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
