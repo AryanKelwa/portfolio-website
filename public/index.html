@@ -6,6 +6,7 @@
   <title>Aryan Kelwa — AI/ML Engineer</title>
   <meta name="description" content="Aryan Kelwa — AI/ML Engineer with 1.8+ years building Generative AI, Agentic AI, and LLM-powered systems." />
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 </head>
@@ -17,7 +18,6 @@
 <!-- ── Navigation ── -->
 <nav class="nav">
   <div class="nav-logo">Aryan<span>.</span></div>
-  <button id="hamburger" aria-label="Open menu">☰</button>
   <ul class="nav-links" id="nav-menu">
     <li><button class="nav-link" data-section="experience" onclick="scrollToSection('experience')">Experience</button></li>
     <li><button class="nav-link" data-section="projects"   onclick="scrollToSection('projects')">Projects</button></li>
@@ -25,19 +25,46 @@
     <li><button class="nav-link" data-section="education"  onclick="scrollToSection('education')">Education</button></li>
     <li><button class="nav-link" data-section="contact"    onclick="scrollToSection('contact')">Contact</button></li>
   </ul>
+  <div class="nav-right">
+    <button id="theme-toggle" aria-label="Toggle theme" title="Switch theme">
+      <span class="theme-icon">🌙</span>
+      <span class="theme-label">Dark</span>
+    </button>
+    <button id="hamburger" aria-label="Open menu">☰</button>
+  </div>
 </nav>
 
 <!-- ── Hero ── -->
 <section id="hero" class="section">
-  <h1 class="hero-title">Aryan<br><span class="accent">Kelwa</span></h1>
-  <p class="hero-tagline">
-    AI/ML Engineer with 1.8+ years building production-grade
-    Generative AI, Agentic AI, and LLM-powered systems that move the needle on ROI.
-  </p>
-  <div class="cta-row">
-    <button class="btn btn-primary" onclick="scrollToSection('contact')">Let's work together</button>
-    <button class="btn btn-ghost"   onclick="scrollToSection('projects')">View projects ↓</button>
+  <div class="hero-left">
+    <div class="hero-badge"><span></span>Active AI Agent Sandbox</div>
+    <h1 class="hero-title">Aryan<br><span class="accent">Kelwa</span></h1>
+    <p class="hero-tagline">
+      AI/ML Engineer with 1.8+ years building production-grade
+      Generative AI, Agentic AI, and LLM-powered systems that move the needle on ROI.
+    </p>
+    <div class="cta-row">
+      <button class="btn btn-primary" onclick="scrollToSection('contact')">Let's work together</button>
+      <button class="btn btn-ghost"   onclick="scrollToSection('projects')">View projects ↓</button>
+    </div>
   </div>
+  
+  <div class="hero-right">
+    <div class="terminal-container">
+      <div class="terminal-header">
+        <div class="terminal-dot red"></div>
+        <div class="terminal-dot yellow"></div>
+        <div class="terminal-dot green"></div>
+        <div class="terminal-title">terminal ></div>
+        <div class="terminal-status">online</div>
+      </div>
+      <div class="terminal-body" id="terminal-output">
+        <span class="term-accent">guest@aryan-portfolio</span>:<span class="term-cmd">~</span>$ python -m venv venv &amp;&amp; source venv/bin/activate<br>
+        <span class="term-log">Activated virtual environment (venv)</span><br>
+      </div>
+    </div>
+  </div>
+  
   <div class="scroll-down">
     <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
     scroll to explore
@@ -56,18 +83,70 @@
     <div class="stat-card"><div class="stat-num">95%</div><div class="stat-label">Production Time Saved</div></div>
   </div>
 
-  <div class="card reveal">
-    <div class="card-head">
+  <div class="timeline-content-card reveal">
+    <div class="timeline-header-row">
       <div>
-        <div class="card-title">AI / ML Engineer</div>
-        <div class="card-company">Xalt Analytics Pvt Ltd · Indore, India</div>
+        <h3 class="role-title">AI / ML Engineer</h3>
+        <p class="role-company">Xalt Analytics Pvt Ltd · Indore, India</p>
       </div>
-      <div class="card-date">Oct 2024 – Present</div>
+      <span class="role-date">Oct 2024 – Present</span>
     </div>
-    <div class="bullet">Architected a GenAI-powered reporting &amp; recommendation system for multi-channel ad campaigns — cutting reporting turnaround by 65% and boosting campaign ROI by 22%.</div>
-    <div class="bullet">Engineered a GenAI UGC ad pipeline reducing production time by 95% and cost by 85%, generating near real-time video ads from a single product image using multi-agent vision, language, and video models.</div>
-    <div class="bullet">Developed a CrewAI custom flow automating campaign activation via router-based preflight checks, natural language-to-SQL conversion, and an analysis Crew.</div>
-    <div class="bullet">Led a virtual photoshoot system with Stable Diffusion + BiRefNet, accelerating creative delivery 3× and reducing production costs by 75%.</div>
+    
+    <div class="impact-grid">
+      <!-- 1. UGC Pipeline -->
+      <div class="impact-card">
+        <div class="impact-header">
+          <span class="impact-tag tag-creative">Creative GenAI</span>
+          <span class="impact-metric">⚡ 95% saved</span>
+        </div>
+        <h4 class="impact-title">GenAI UGC Ad Production Pipeline</h4>
+        <p class="impact-desc">Engineered an end-to-end UGC ad pipeline reducing production costs by 85% and turnaround by 95%. Generates near real-time video ads from a single product image using multi-agent vision, language, and video diffusion models.</p>
+      </div>
+
+      <!-- 2. GenAI Reporting -->
+      <div class="impact-card">
+        <div class="impact-header">
+          <span class="impact-tag tag-analytics">Analytics &amp; LLM</span>
+          <span class="impact-metric">📈 65% faster</span>
+        </div>
+        <h4 class="impact-title">Reporting &amp; Recommender System</h4>
+        <p class="impact-desc">Architected a reporting system for multi-channel ad campaigns that cut turnaround by 65% and boosted campaign ROI by 22% using advanced prompt engineering and reasoning.</p>
+      </div>
+
+      <!-- 3. CrewAI Custom Flow -->
+      <div class="impact-card">
+        <div class="impact-header">
+          <span class="impact-tag tag-agent">Agentic Workflows</span>
+          <span class="impact-metric">CrewAI Flow</span>
+        </div>
+        <h4 class="impact-title">Automated Activation Agent Flow</h4>
+        <p class="impact-desc">Developed a CrewAI custom flow automating campaign activation via router-based preflight checks, natural language-to-SQL DB conversions, and automated crew analyses.</p>
+        <button class="flow-schema-btn" id="flow-toggle-btn">Show Agent Flow ↓</button>
+        <div class="flow-schema" id="agent-flow-schema">
+          <div class="schema-node">User Prompt</div>
+          <div class="schema-arrow">➔</div>
+          <div class="schema-node">Router</div>
+          <div class="schema-arrow">➔</div>
+          <div class="schema-node">NL-to-SQL</div>
+          <div class="schema-arrow">➔</div>
+          <div class="schema-node">SQL DB</div>
+          <div class="schema-arrow">➔</div>
+          <div class="schema-node">Crew Analysis</div>
+          <div class="schema-arrow">➔</div>
+          <div class="schema-node">Activated</div>
+        </div>
+      </div>
+
+      <!-- 4. Virtual Photoshoot -->
+      <div class="impact-card">
+        <div class="impact-header">
+          <span class="impact-tag tag-vision">Computer Vision</span>
+          <span class="impact-metric">3× delivery</span>
+        </div>
+        <h4 class="impact-title">Virtual Photoshoot System</h4>
+        <p class="impact-desc">Led the implementation of a virtual photoshoot system with Stable Diffusion + BiRefNet, accelerating creative asset delivery 3× and cutting costs by 75%.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -77,11 +156,16 @@
   <h2 class="section-title">Projects</h2>
   <div class="divider-line"></div>
 
+  <!-- Project 1 -->
   <div class="card reveal">
     <div class="card-head">
       <div class="card-title">AI-Driven Marketing Automation System</div>
+      <div class="tag-row">
+        <span class="tag" style="background:rgba(212,83,128,0.1);color:var(--pink);border-color:rgba(212,83,128,0.2);">⚡ 80% Writing Cut</span>
+        <span class="tag" style="background:var(--teal-dim);color:var(--teal);border-color:rgba(31,201,150,0.2);">📈 25-35% ROI</span>
+      </div>
     </div>
-    <div class="tag-row">
+    <div class="tag-row" style="margin-bottom:1rem;">
       <span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">ML</span>
       <span class="tag">Flask</span><span class="tag">Unsupervised Learning</span>
     </div>
@@ -90,18 +174,105 @@
     <div class="bullet">Production-grade sentiment service via HuggingFace transformers — 80% classification accuracy on campaign feedback.</div>
     <div class="bullet">RAG-powered chatbot with semantic search &amp; vector retrieval, reducing support tickets significantly.</div>
     <div class="bullet">Real-time budget allocation &amp; ad scheduling — improved ROI by 25–35% and cut wasted ad spend by 20%.</div>
+    
+    <button class="btn btn-ghost demo-trigger-btn" id="marketing-demo-btn">⚡ Try Ad Copy Demo</button>
+    
+    <!-- Expandable Demo Drawer -->
+    <div class="project-demo-drawer" id="marketing-demo">
+      <div class="demo-wrapper">
+        <div class="demo-controls">
+          <div class="demo-input-group">
+            <label for="demo-prod-name">Product Name</label>
+            <input type="text" id="demo-prod-name" value="SmartAgent CRM" />
+          </div>
+          <div class="demo-input-group">
+            <label for="demo-prod-cat">Category</label>
+            <select id="demo-prod-cat">
+              <option value="saas">SaaS / B2B Software</option>
+              <option value="ecommerce">E-Commerce Goods</option>
+              <option value="fitness">Fitness &amp; Health</option>
+              <option value="gaming">Mobile Gaming</option>
+            </select>
+          </div>
+          <div class="demo-input-group">
+            <label for="demo-tone">Copy Tone</label>
+            <select id="demo-tone">
+              <option value="witty">Witty &amp; Creative</option>
+              <option value="professional">Professional / Direct</option>
+              <option value="bold">Bold &amp; Urgency</option>
+            </select>
+          </div>
+        </div>
+        <button class="demo-submit-btn" id="run-marketing-btn">Generate AI Ad Copies</button>
+        
+        <div class="demo-output-console">
+          <div class="console-head">
+            <span>Console logs (Simulated Llama-3-8B)</span>
+            <span class="pulse-dot"></span>
+          </div>
+          <div class="console-body" id="marketing-console-logs">Ready. Select parameters and click "Generate".</div>
+        </div>
+      </div>
+    </div>
   </div>
 
+  <!-- Project 2 -->
   <div class="card reveal">
     <div class="card-head">
       <div class="card-title">Prediction &amp; Risk Management System</div>
+      <div class="tag-row">
+        <span class="tag" style="background:var(--teal-dim);color:var(--teal);border-color:rgba(31,201,150,0.2);">📊 76% Model Acc</span>
+        <span class="tag" style="background:rgba(224,176,111,0.1);color:var(--amber);border-color:rgba(224,176,111,0.2);">🛡️ Auto Hedging</span>
+      </div>
     </div>
-    <div class="tag-row">
+    <div class="tag-row" style="margin-bottom:1rem;">
       <span class="tag">ML</span><span class="tag">CatBoost</span>
       <span class="tag">Feature Engineering</span><span class="tag">Model Evaluation</span>
     </div>
     <div class="bullet">CatBoost-based predictive model for player win probabilities using advanced feature engineering on historical data — 76% model accuracy.</div>
     <div class="bullet">Automated hedging &amp; risk-management system with adaptive stop-loss and target-profit mechanisms for controlled exposure.</div>
+    
+    <button class="btn btn-ghost demo-trigger-btn" id="risk-demo-btn">📈 Run Risk Simulation</button>
+    
+    <!-- Expandable Demo Drawer -->
+    <div class="project-demo-drawer" id="risk-demo">
+      <div class="demo-wrapper">
+        <div class="demo-risk-header">
+          <div class="risk-metric-box">
+            <div class="risk-metric-val" id="risk-win-prob">--%</div>
+            <div class="risk-metric-lbl">Win Probability</div>
+          </div>
+          <div class="risk-metric-box">
+            <div class="risk-metric-val" id="risk-hedging-status" style="color:var(--text-dim)">INACTIVE</div>
+            <div class="risk-metric-lbl">Hedging State</div>
+          </div>
+          <div class="risk-metric-box">
+            <div class="risk-metric-val" id="risk-exposure">$0.00</div>
+            <div class="risk-metric-lbl">Active Exposure</div>
+          </div>
+        </div>
+        
+        <div class="chart-container">
+          <svg viewBox="0 0 400 150" class="svg-chart" id="live-risk-chart">
+            <line x1="0" y1="30" x2="400" y2="30" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3"></line>
+            <line x1="0" y1="75" x2="400" y2="75" stroke="rgba(255,255,255,0.08)"></line>
+            <line x1="0" y1="120" x2="400" y2="120" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3"></line>
+            
+            <line x1="0" y1="105" x2="400" y2="105" stroke="var(--pink)" stroke-dasharray="5" opacity="0.6"></line>
+            <text x="5" y="100" fill="var(--pink)" font-size="8" opacity="0.8">Risk Threshold (30% Win Prob)</text>
+            
+            <path d="" fill="none" stroke="var(--teal)" stroke-width="2" id="chart-path"></path>
+            <circle cx="0" cy="0" r="4" fill="var(--teal)" id="chart-dot" style="display:none;"></circle>
+          </svg>
+        </div>
+        
+        <div class="demo-buttons">
+          <button class="demo-submit-btn" id="run-risk-btn">Simulate Match &amp; Hedging</button>
+          <button class="demo-submit-btn reset-btn" id="reset-risk-btn" disabled>Reset</button>
+        </div>
+        <div class="risk-alerts-log" id="risk-alerts-log">Ready to start live probability match simulation.</div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -112,54 +283,282 @@
   <div class="divider-line"></div>
 
   <div class="reveal">
+    <!-- Category 1: Core AI / ML Technologies -->
     <div class="skills-category">
       <div class="skills-cat-label purple">Core AI / ML Technologies</div>
       <div class="skills-grid">
-        <span class="skill-pill purple">Machine Learning</span>
-        <span class="skill-pill purple">Generative AI</span>
-        <span class="skill-pill purple">Agentic AI</span>
-        <span class="skill-pill purple">LLMs</span>
-        <span class="skill-pill purple">RAG</span>
-        <span class="skill-pill purple">NLP</span>
-        <span class="skill-pill purple">Diffusion Models</span>
-        <span class="skill-pill purple">Deep Learning</span>
-        <span class="skill-pill purple">Prompt Engineering</span>
-        <span class="skill-pill purple">Reinforcement Learning</span>
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-3.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2Z"/>
+            <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-3.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2Z"/>
+          </svg>
+          <span>Machine Learning</span>
+        </div>
+        
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m10.607 10.607l.707.707M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+            <path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20z" opacity="0.3"/>
+          </svg>
+          <span>Generative AI</span>
+        </div>
+        
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Agentic AI</span>
+        </div>
+        
+        <div class="skill-card hover-amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="3"></path>
+          </svg>
+          <span>LLMs</span>
+        </div>
+        
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+            <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+            <path d="M12 11v6m-3-3h6" stroke-width="1.5"></path>
+          </svg>
+          <span>RAG</span>
+        </div>
+        
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+          <span>NLP</span>
+        </div>
+
+        <div class="skill-card hover-pink">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--pink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span>Deep Learning</span>
+        </div>
+
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+            <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12z" stroke-dasharray="2 2"/>
+            <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+          </svg>
+          <span>Prompt Engineering</span>
+        </div>
+
+        <div class="skill-card hover-amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 8v4l3 3M12 2a10 10 0 0 1 10 10" stroke-dasharray="3 3"/>
+          </svg>
+          <span>Reinforcement Learning</span>
+        </div>
+
+        <div class="skill-card hover-pink">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--pink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+          <span>Diffusion Models</span>
+        </div>
       </div>
     </div>
 
+    <!-- Category 2: Frameworks & Libraries -->
     <div class="skills-category">
       <div class="skills-cat-label teal">Frameworks &amp; Libraries</div>
       <div class="skills-grid">
-        <span class="skill-pill teal">LangChain</span>
-        <span class="skill-pill teal">LangGraph</span>
-        <span class="skill-pill teal">CrewAI</span>
-        <span class="skill-pill teal">PyTorch</span>
-        <span class="skill-pill teal">TensorFlow</span>
-        <span class="skill-pill teal">FastAPI</span>
-        <span class="skill-pill teal">Transformers</span>
-        <span class="skill-pill teal">Scikit-learn</span>
-        <span class="skill-pill teal">OpenCV</span>
-        <span class="skill-pill teal">AgentOps</span>
-        <span class="skill-pill teal">Pydantic</span>
-        <span class="skill-pill teal">NumPy / Pandas</span>
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00D28A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+          </svg>
+          <span>LangChain</span>
+        </div>
+
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="5" r="3" fill="var(--purple)" fill-opacity="0.2"></circle>
+            <circle cx="5" cy="19" r="3" fill="var(--purple)" fill-opacity="0.2"></circle>
+            <circle cx="19" cy="19" r="3" fill="var(--purple)" fill-opacity="0.2"></circle>
+            <line x1="12" y1="8" x2="6.5" y2="16.5"></line>
+            <line x1="12" y1="8" x2="17.5" y2="16.5"></line>
+            <line x1="8" y1="19" x2="16" y2="19"></line>
+          </svg>
+          <span>LangGraph</span>
+        </div>
+
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#22d4a0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>CrewAI</span>
+        </div>
+
+        <div class="skill-card hover-pytorch">
+          <i class="devicon-pytorch-original colored"></i>
+          <span>PyTorch</span>
+        </div>
+
+        <div class="skill-card hover-tensorflow">
+          <i class="devicon-tensorflow-original colored"></i>
+          <span>TensorFlow</span>
+        </div>
+
+        <div class="skill-card hover-fastapi">
+          <i class="devicon-fastapi-plain colored"></i>
+          <span>FastAPI</span>
+        </div>
+
+        <div class="skill-card hover-huggingface">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10" fill="#FFD214" stroke="#DCA200"/>
+            <path d="M12 16a4 4 0 0 1-4-4h8a4 4 0 0 1-4 4z" fill="#000"/>
+            <circle cx="9" cy="9.5" r="1.5" fill="#000"/>
+            <circle cx="15" cy="9.5" r="1.5" fill="#000"/>
+          </svg>
+          <span>Transformers</span>
+        </div>
+
+        <div class="skill-card hover-scikitlearn">
+          <i class="devicon-scikitlearn-plain colored"></i>
+          <span>Scikit-learn</span>
+        </div>
+
+        <div class="skill-card hover-opencv">
+          <i class="devicon-opencv-plain colored"></i>
+          <span>OpenCV</span>
+        </div>
+
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+          <span>AgentOps</span>
+        </div>
+
+        <div class="skill-card hover-pink">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--pink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 11 2 2 4-4"></path>
+          </svg>
+          <span>Pydantic</span>
+        </div>
+
+        <div class="skill-card hover-numpy">
+          <i class="devicon-numpy-plain colored"></i>
+          <span>NumPy</span>
+        </div>
+
+        <div class="skill-card hover-pandas">
+          <i class="devicon-pandas-plain colored"></i>
+          <span>Pandas</span>
+        </div>
       </div>
     </div>
 
+    <!-- Category 3: Platforms, Databases & Tools -->
     <div class="skills-category">
       <div class="skills-cat-label amber">Platforms, Databases &amp; Tools</div>
       <div class="skills-grid">
-        <span class="skill-pill amber">AWS</span>
-        <span class="skill-pill amber">PostgreSQL</span>
-        <span class="skill-pill amber">MongoDB</span>
-        <span class="skill-pill amber">ChromaDB</span>
-        <span class="skill-pill amber">HuggingFace</span>
-        <span class="skill-pill amber">Git / GitHub</span>
-        <span class="skill-pill amber">Power BI</span>
-        <span class="skill-pill amber">Vercel</span>
-        <span class="skill-pill amber">Python</span>
-        <span class="skill-pill amber">SQL</span>
-        <span class="skill-pill amber">RESTful API</span>
+        <div class="skill-card hover-aws">
+          <i class="devicon-amazonwebservices-plain-wordmark colored"></i>
+          <span>AWS</span>
+        </div>
+
+        <div class="skill-card hover-postgres">
+          <i class="devicon-postgresql-plain colored"></i>
+          <span>PostgreSQL</span>
+        </div>
+
+        <div class="skill-card hover-mongodb">
+          <i class="devicon-mongodb-plain colored"></i>
+          <span>MongoDB</span>
+        </div>
+
+        <div class="skill-card hover-teal">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="9" fill="url(#chromaGrad)" stroke="rgba(255,255,255,0.15)"></circle>
+            <defs>
+              <linearGradient id="chromaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FF5E62"/>
+                <stop offset="50%" stop-color="#FF9966"/>
+                <stop offset="100%" stop-color="#FFD97D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span>ChromaDB</span>
+        </div>
+
+        <div class="skill-card hover-huggingface">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10" fill="#FFD214" stroke="#DCA200"/>
+            <path d="M12 16a4 4 0 0 1-4-4h8a4 4 0 0 1-4 4z" fill="#000"/>
+            <circle cx="9" cy="9.5" r="1.5" fill="#000"/>
+            <circle cx="15" cy="9.5" r="1.5" fill="#000"/>
+          </svg>
+          <span>HuggingFace</span>
+        </div>
+
+        <div class="skill-card hover-git">
+          <i class="devicon-git-plain colored"></i>
+          <span>Git / GitHub</span>
+        </div>
+
+        <div class="skill-card hover-powerbi">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <rect x="3" y="14" width="4" height="8" rx="1" fill="#E6AD12"></rect>
+            <rect x="10" y="8" width="4" height="14" rx="1" fill="#F2C811"></rect>
+            <rect x="17" y="2" width="4" height="20" rx="1" fill="#F9E016"></rect>
+          </svg>
+          <span>Power BI</span>
+        </div>
+
+        <div class="skill-card hover-vercel">
+          <i class="devicon-vercel-original"></i>
+          <span>Vercel</span>
+        </div>
+
+        <div class="skill-card hover-python">
+          <i class="devicon-python-plain colored"></i>
+          <span>Python</span>
+        </div>
+
+        <div class="skill-card hover-amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+            <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+          </svg>
+          <span>SQL</span>
+        </div>
+
+        <div class="skill-card hover-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="6" height="6" rx="1"></rect>
+            <rect x="16" y="2" width="6" height="6" rx="1"></rect>
+            <rect x="9" y="16" width="6" height="6" rx="1"></rect>
+            <line x1="5" y1="8" x2="5" y2="12"></line>
+            <line x1="19" y1="8" x2="19" y2="12"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <line x1="12" y1="12" x2="12" y2="16"></line>
+          </svg>
+          <span>RESTful API</span>
+        </div>
       </div>
     </div>
   </div>
